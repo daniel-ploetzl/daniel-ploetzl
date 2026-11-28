@@ -5,7 +5,7 @@
 
 ## Professional Focus
 
-- **AI Agent Security:** Limiting which tools an AI agent can use and what it may do on someone’s behalf.
+- **AI Agent Security:** Securing agent identities, delegated authorisation and tool execution against unauthorised access and privilege escalation.
 - **Identity and Access Management (IAM):** Governing how access is granted, reviewed and revoked, including privileged access.
 - **Non-Human Identity Security:** Securing how applications and services authenticate and how their credentials are stored and rotated.
 - **Offensive Security Validation:** Analysing attack paths and testing whether identity, access-control and security boundaries withstand realistic attacks.
