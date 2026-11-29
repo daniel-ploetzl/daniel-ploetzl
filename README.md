@@ -5,12 +5,11 @@
 
 ## Professional Focus
 
-- **AI Agent Security:** Securing agent identities, delegated authorisation and tool execution against unauthorised access and privilege escalation.
-- **Identity and Access Management (IAM):** Governing how access is granted, reviewed and revoked, including privileged access.
-- **Non-Human Identity Security:** Securing how applications and services authenticate and how their credentials are stored and rotated.
-- **Offensive Security Validation:** Analysing attack paths and testing whether identity, access-control and security boundaries withstand realistic attacks.
+- **IAM and Authorisation Security:** Securing human and non-human identities, delegated access and permissions through authentication, least privilege and independent authorisation controls.
+- **AI-assisted Offensive Security:** Using automation to discover, exploit and validate vulnerabilities, attack paths and weaknesses in security controls.
+- **AI Agent Security:** Assessing and mitigating prompt injection, goal hijacking, tool misuse and excessive permissions through least agency and secure tool execution.
 
-A central question driving this direction is how autonomous systems obtain, use and delegate permissions, how these relationships can be abused and how their security can be assessed and governed.
+My focus lies at the intersection of these disciplines: understanding how identities and permissions can be abused, how AI agents can be manipulated into unauthorised actions and how effective security controls can be validated through realistic offensive testing.
 <br><br>
 
 ## 🛠️ Tech Stack
@@ -44,8 +43,8 @@ A central question driving this direction is how autonomous systems obtain, use 
 
 ## 📁 Selected Projects
 
-- 🔐 [ai-agent-security-lab](https://github.com/daniel-ploetzl/ai-agent-security-lab) - Delegated permissions for AI agent tool calls. A gateway checks the report owner’s grant before the AI agent can read an internal report.
-- 💻 [rp2350-hid-security-lab](https://github.com/daniel-ploetzl/rp2350-hid-security-lab) - ECDSA host authorisation, AES-GCM protection for flash records and signed and encrypted RP2350 firmware with keys provisioned in OTP memory.
+- 🔐 [ai-agent-security-lab](https://github.com/daniel-ploetzl/ai-agent-security-lab) - Offensive security lab demonstrating AI agent manipulation and independent authorisation controls that prevent unauthorised tool execution.
+- 💻 [rp2350-hid-security-lab](https://github.com/daniel-ploetzl/rp2350-hid-security-lab) - RP2350 firmware research lab exploring cryptographic host authentication and authorisation, secure embedded design and USB HID behaviour on Raspberry Pi Pico 2 boards.
 - 🧵 [zephyr-lab](https://github.com/daniel-ploetzl/zephyr-lab) - Zephyr RTOS in C on Raspberry Pi Pico 2 W with Thread scheduling, including how a race condition affects a shared counter and how a mutex protects it.
 - 🔒 [ft_transcendence](https://github.com/daniel-ploetzl/ft_transcendence) - Full-stack team project. Led technical architecture and implemented the security layer, including ModSecurity, OWASP CRS and HashiCorp Vault.
 <br><br>
