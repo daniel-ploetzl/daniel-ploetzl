@@ -9,7 +9,7 @@ My work combines hands-on security research, systems programming and offensive t
 
 - **Identity & Access Management (IAM):** Securing human and non-human identities through phishing-resistant authentication, token protection, least privilege and context-aware access decisions, with continuous reassessment and rapid revocation.
 
-- **AI-assisted Offensive Security:** Using AI to accelerate reconnaissance, vulnerability analysis and controlled exploitation, exposing attack paths before adversaries exploit them and translating findings into prioritised remediation and detection.
+- **AI-assisted Offensive Security:** Using AI to accelerate reconnaissance, vulnerability analysis and controlled exploitation, exposing attack paths before adversaries exploit them and translating findings into prioritised detection and response.
   
 - **AI Agent Security:** Preventing manipulated or compromised agents from exceeding their assigned authority through least agency, restricted tool execution, independent permission checks and human approval for high-impact actions.
 <br><br>
