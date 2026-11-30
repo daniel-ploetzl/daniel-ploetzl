@@ -2,6 +2,8 @@
 
 42 Vienna graduate, currently specialising in cybersecurity through the 42 Mastery programme. 
 <br><br>
+My work combines hands-on security research, systems programming and offensive techniques to uncover exploitable weaknesses, secure identities and permissions and prevent AI agents from exceeding their authorised capabilities. Through practical projects, I develop and demonstrate security controls against realistic attack scenarios.
+<br><br>
 
 ## Professional Focus
 
