@@ -1,15 +1,15 @@
 # Daniel Plötzl
 
-42 Vienna graduate (June 2026), currently specialising in cybersecurity through the 42 Mastery programme. 
+42 Vienna graduate, currently specialising in cybersecurity through the 42 Mastery programme. 
 <br><br>
 
 ## Professional Focus
 
-- **IAM and Authorisation Security:** Securing human and non-human identities, delegated access and permissions through authentication, least privilege and independent authorisation controls.
-- **AI-assisted Offensive Security:** Using automation to discover, exploit and validate vulnerabilities, attack paths and weaknesses in security controls.
-- **AI Agent Security:** Assessing and mitigating prompt injection, goal hijacking, tool misuse and excessive permissions through least agency and secure tool execution.
+- **Identity & Access Management (IAM):** Securing human and non-human identities through phishing-resistant authentication, token protection, least privilege and context-aware access decisions, with continuous reassessment and rapid revocation.
 
-My focus lies at the intersection of these disciplines: understanding how identities and permissions can be abused, how AI agents can be manipulated into unauthorised actions and how effective security controls can be validated through realistic offensive testing.
+- **AI-assisted Offensive Security:** Using AI to accelerate reconnaissance, vulnerability analysis and controlled exploitation, exposing attack paths before adversaries exploit them and translating findings into prioritised remediation and detection.
+  
+- **AI Agent Security:** Preventing manipulated or compromised agents from exceeding their assigned authority through least agency, restricted tool execution, independent permission checks and human approval for high-impact actions.
 <br><br>
 
 ## 🛠️ Tech Stack
