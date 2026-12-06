@@ -45,7 +45,7 @@ My work combines hands-on security research, systems programming and offensive t
 
 ## 📁 Selected Projects
 
-- 🔐 [ai-agent-security-lab](https://github.com/daniel-ploetzl/ai-agent-security-lab) - Offensive security lab demonstrating AI agent manipulation and independent authorisation controls that prevent unauthorised tool execution.
+- 🔐 [ai-agent-security-lab](https://github.com/daniel-ploetzl/ai-agent-security-lab) - AI agent security lab testing delegated tool permissions, bearer credential limits and independent authorisation. Scripted proposals verify that denied requests never reach the protected report reader.
 - 💻 [rp2350-hid-security-lab](https://github.com/daniel-ploetzl/rp2350-hid-security-lab) - RP2350 firmware research lab exploring cryptographic host authentication and authorisation, secure embedded design and USB HID behaviour on Raspberry Pi Pico 2 boards.
 - 🧵 [zephyr-lab](https://github.com/daniel-ploetzl/zephyr-lab) - Zephyr RTOS in C on Raspberry Pi Pico 2 W with Thread scheduling, including how a race condition affects a shared counter and how a mutex protects it.
 - 🔒 [ft_transcendence](https://github.com/daniel-ploetzl/ft_transcendence) - Full-stack team project. Led technical architecture and implemented the security layer, including ModSecurity, OWASP CRS and HashiCorp Vault.
